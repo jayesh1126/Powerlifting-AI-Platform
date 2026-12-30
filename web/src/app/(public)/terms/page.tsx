@@ -96,7 +96,7 @@ export default function TermsPage() {
       <p className="mb-4">
         All content, software, design, trademarks, and intellectual property
         associated with PowerliftingAI are the exclusive property of{" "}
-        <strong>PowerliftingAI Ltd</strong> or its licensors.
+        <strong>Jayesh Utchanah</strong> or its licensors.
       </p>
       <p className="mb-4">
         We grant you a limited, non-exclusive, non-transferable, revocable

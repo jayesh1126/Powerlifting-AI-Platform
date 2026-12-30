@@ -210,5 +210,5 @@ docker compose exec opl-db psql -U opl -d openpowerlifting -f /docker-entrypoint
 
 ---
 
-© 2026 Powerlifting AI Ltd. All rights reserved. This is proprietary
+© 2026 Jayesh Utchanah. All rights reserved. This is proprietary
 software — see [LICENSE](LICENSE).

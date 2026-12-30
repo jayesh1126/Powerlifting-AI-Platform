@@ -37,7 +37,7 @@ export function Footer() {
         </div>
 
         <p className="text-gray-500 text-center sm:text-right w-full sm:w-auto">
-          © {new Date().getFullYear()} PowerliftingAI Ltd. All rights reserved.
+          © {new Date().getFullYear()} Jayesh Utchanah. All rights reserved.
         </p>
       </div>
     </footer>
